@@ -1,0 +1,10 @@
+{
+  "schema": "rrp_moe_config_v1",
+  "model_id": "deepseek-ai/deepseek-vl2-tiny",
+  "method": "rolemerge_tcs",
+  "keep_ratio": 0.625,
+  "collision_weight": 0.03,
+  "profile_tasks": ["textvqa_val_lite", "chartqa_lite", "scienceqa_img"],
+  "profile_buckets": ["image_tokens", "question_tokens", "answer_decode_tokens"]
+}
+

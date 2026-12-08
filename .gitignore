@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter / Notebooks
+.ipynb_checkpoints/
+
+# Experiment outputs, checkpoints, & datasets
+runs/
+outputs/
+checkpoints/
+datasets/
+data/
+logs/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
